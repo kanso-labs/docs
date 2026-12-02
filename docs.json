@@ -23,7 +23,7 @@
       "vscode"
     ]
   },
-  "description": "Guides for Kanso Labs' open-source projects: the Kanso UI design system, the Style Dictionary plugin, Home Assistant packaging and the conventions behind them.",
+  "description": "Guides for Kanso Labs' open-source projects: the Kanso UI libraries, which implement Kanso, the design system; the Style Dictionary plugin; Home Assistant packaging; and the conventions behind them.",
   "favicon": "/favicon.svg",
   "fonts": {
     "family": "Roboto Flex",
@@ -54,7 +54,7 @@
     "href": "https://docs.kansolabs.org",
     "light": "/logo/light.svg"
   },
-  "name": "Kanso Labs",
+  "name": "Kanso Labs docs",
   "navbar": {
     "links": [
       {
@@ -227,6 +227,7 @@
       "og:image:alt": "Kanso Labs",
       "og:image:height": "630",
       "og:image:width": "1200",
+      "og:site_name": "Kanso Labs",
       "twitter:card": "summary_large_image",
       "twitter:image": "https://docs.kansolabs.org/images/og-card-1200x630.png"
     }
